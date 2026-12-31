@@ -1,6 +1,6 @@
 # crs68k-practice-by-claude
 
-(AI-gen used) Practice mod for Cho Ren Sha 68K 1.10 Windows version
+(AI-generated) Practice mod for Cho Ren Sha 68K 1.10 Windows version
 
 drop `crs68k_practice.ini` and `dinput8.dll` into your CRS68K folder alongside
 the `.exe`
