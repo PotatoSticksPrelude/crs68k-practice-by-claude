@@ -40,9 +40,9 @@ bomb it's a good combo
 
 instead of START and CONTINUE it now has START NEW RUN and PRACTICE
 
-- **START NEW RUN** starts a non-modified run of the actual game, with the
-  exception of auto-fire and `WASD` controls. the former can be turned off of
-  course.
+- **START NEW RUN** starts a non-modified run of the actual game, un-modified 
+  with the exception of auto-fire and `WASD` controls. the former can be turned 
+  off of course.
 - **PRACTICE** opens the practice menu
 
 I had claude do a bunch of testing to make sure the replays recorded in START
